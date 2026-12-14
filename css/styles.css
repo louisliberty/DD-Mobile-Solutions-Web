@@ -152,12 +152,9 @@ h3 { font-size: 19px; font-weight: 700; }
 
 /* FAQ */
 .faq { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 48px; align-items: start; }
-.faq details { border-bottom: 1px solid var(--line); padding: 18px 0; }
-.faq summary { font-weight: 700; cursor: pointer; list-style: none; display: flex; justify-content: space-between; gap: 16px; }
-.faq summary::-webkit-details-marker { display: none; }
-.faq summary::after { content: "+"; color: var(--red-dark); font-weight: 700; font-size: 20px; line-height: 1; }
-.faq details[open] summary::after { content: "–"; }
-.faq details p { color: var(--muted); padding-top: 10px; }
+.faq__item { border-bottom: 1px solid var(--line); padding: 22px 0; display: flex; flex-direction: column; gap: 10px; }
+.faq__item h3 { font-family: var(--body); text-transform: none; letter-spacing: 0; font-size: 18px; font-weight: 700; line-height: 1.35; }
+.faq__item p { color: var(--muted); }
 
 /* Booking */
 .book { flex-direction: row; flex-wrap: wrap; align-items: flex-start; gap: 48px; }
