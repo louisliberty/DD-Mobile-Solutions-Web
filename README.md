@@ -7,11 +7,11 @@ The website for D&D Mobile Solutions, a mobile mechanic in Berlin, NJ. It's a st
 | Page | URL | Targets searches like |
 | --- | --- | --- |
 | Home | `/` | mobile mechanic Berlin NJ |
-| Services | `/services/` | mobile auto repair South Jersey |
-| Brake repair | `/brake-repair/` | mobile brake repair, brake pads and rotors near me |
-| Diagnostics | `/diagnostics/` | check engine light diagnostic, mobile car diagnostics |
-| No-start, battery & alternator | `/no-start-battery-alternator/` | car won't start, mobile battery / alternator / starter replacement |
-| Oil change | `/oil-change/` | mobile oil change |
+| Services | `/services/` | mobile auto repair South Jersey (the hub that links to each service page) |
+| Brake repair | `/services/brake-repair/` | mobile brake repair, brake pads and rotors near me |
+| Diagnostics | `/services/diagnostics/` | check engine light diagnostic, mobile car diagnostics |
+| No-start, battery & alternator | `/services/no-start-battery-alternator/` | car won't start, mobile battery / alternator / starter replacement |
+| Oil change | `/services/oil-change/` | mobile oil change |
 | Service area | `/service-area/` | mobile mechanic Voorhees / Cherry Hill / Marlton … |
 | About | `/about/` | Dan Soboloski, ASE-certified mechanic |
 | Contact | `/contact/` | booking form, phone, service area |
